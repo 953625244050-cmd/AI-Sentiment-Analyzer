@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Sentiment Analyzer</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <div class="icon">AI</div>
+            <h1>Sentiment Analyzer</h1>
+            <p>Discover the mood behind your words</p>
+        </div>
+
+        <div class="analyzer-card">
+
+            <label for="userText">Enter your sentence</label>
+
+            <textarea
+                id="userText"
+                placeholder="Example: I am having a wonderful day..."
+                maxlength="1000"
+            ></textarea>
+
+            <div class="character-count">
+                <span id="count">0</span>/1000
+            </div>
+
+            <button id="analyzeBtn" onclick="analyzeText()">
+                Analyze Sentiment
+            </button>
+
+            <div id="loading" class="loading hidden">
+                Analyzing your sentence...
+            </div>
+
+            <div id="result" class="result hidden">
+                <p>Your sentence mood is</p>
+                <h2 id="mood"></h2>
+                <p id="description"></p>
+            </div>
+
+            <div id="error" class="error hidden"></div>
+
+        </div>
+
+        <div class="footer">
+            <p>Powered by Machine Learning</p>
+            <p>Positive | Negative | Neutral</p>
+        </div>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
